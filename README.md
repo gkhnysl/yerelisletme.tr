@@ -1,0 +1,2 @@
+# yerelisletme.tr
+manifesto
